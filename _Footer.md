@@ -1,0 +1,1 @@
+copyright© Alrik 2024
